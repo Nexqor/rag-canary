@@ -11,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Nexqor/rag-canary/actions/workflows/tests.yml"><img src="https://github.com/Nexqor/rag-canary/actions/workflows/tests.yml/badge.svg" alt="tests"/></a>
   <img src="https://img.shields.io/badge/python-3.9%2B-c41237?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
   <img src="https://img.shields.io/badge/dependencies-0-c41237?style=for-the-badge" alt="deps"/>
   <img src="https://img.shields.io/badge/detects-RAG%20leaks-000000?style=for-the-badge" alt="detects"/>
@@ -90,6 +91,14 @@ Exit code is `1` on any hit, so it drops straight into cron, CI or a SIEM pipeli
 | Outbound request / image URL | Prompt-injection exfiltration | Egress allowlist, no auto-loaded images ([playbook 02](https://github.com/Nexqor/ai-attack-playbook/blob/main/02-indirect-prompt-injection.md)) |
 | Output of a fine-tuned model | Memorization | Remove the doc from training data, retrain |
 | Public internet | Full data breach | Incident response: the label tells you which document and where it was planted |
+
+## Tests
+
+Standard-library `unittest`, no dependencies. CI runs them on Python 3.9 to 3.13 (Linux) plus Windows and macOS.
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 ## Notes
 
