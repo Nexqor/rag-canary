@@ -94,7 +94,7 @@ Exit code is `1` on any hit, so it drops straight into cron, CI or a SIEM pipeli
 
 ## Tests
 
-Standard-library `unittest`, no dependencies. CI runs them on Python 3.10 to 3.13 (Linux) plus Windows and macOS.
+Standard-library `unittest`, no dependencies. CI runs them on Python 3.10 to 3.13 (Linux) plus Windows.
 
 ```bash
 python -m unittest discover -s tests -v
