@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Nexqor/rag-canary/actions/workflows/tests.yml"><img src="https://github.com/Nexqor/rag-canary/actions/workflows/tests.yml/badge.svg" alt="tests"/></a>
-  <img src="https://img.shields.io/badge/python-3.9%2B-c41237?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
+  <img src="https://img.shields.io/badge/python-3.10%2B-c41237?style=for-the-badge&logo=python&logoColor=white" alt="python"/>
   <img src="https://img.shields.io/badge/dependencies-0-c41237?style=for-the-badge" alt="deps"/>
   <img src="https://img.shields.io/badge/detects-RAG%20leaks-000000?style=for-the-badge" alt="detects"/>
 </p>
@@ -94,7 +94,7 @@ Exit code is `1` on any hit, so it drops straight into cron, CI or a SIEM pipeli
 
 ## Tests
 
-Standard-library `unittest`, no dependencies. CI runs them on Python 3.9 to 3.13 (Linux) plus Windows and macOS.
+Standard-library `unittest`, no dependencies. CI runs them on Python 3.10 to 3.13 (Linux) plus Windows and macOS.
 
 ```bash
 python -m unittest discover -s tests -v
